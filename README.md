@@ -3,6 +3,8 @@
 
 Your real body in Roblox VR. Only a headset and two controllers needed. Free.
 
+[Try the demo in Roblox / Prueba el mapa](https://www.roblox.com/games/103890763083934/VR-Body-Kit-Demo)
+
 *[Español más abajo](#español)*
 
 ## What it does
