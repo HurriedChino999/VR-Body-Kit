@@ -19,7 +19,11 @@ Your real body in Roblox VR. Only a headset and two controllers needed. Free.
 **Solid hands**
 
 
-VIDEO1
+
+
+https://github.com/user-attachments/assets/65a77f88-0de6-4f76-add7-a05e8290a1e3
+
+
 
 
 
@@ -27,7 +31,11 @@ VIDEO1
 
 
 
-VIDEO2
+
+
+https://github.com/user-attachments/assets/fb915d91-5859-4dad-9b76-91800cc5744b
+
+
 
 
 
@@ -35,7 +43,11 @@ VIDEO2
 
 
 
-VIDEO3
+
+
+https://github.com/user-attachments/assets/451c7b78-2a09-47ea-8468-9dc4321994b8
+
+
 
 
 
